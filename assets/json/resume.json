@@ -29,10 +29,15 @@
       "position": "Senior Machine Learning Engineer",
       "startDate": "2025-04-01",
       "endDate": "",
+      "summary": "Established the company's machine learning program from first principles: strategy, platform, engineering standards, and production models.",
       "highlights": [
-        "Founded Optimum Energy's ML practice, defining its strategy, tooling, and production models.",
-        "Owned the architecture of the company's ML pipelines and directed deployment.",
-        "Designed a novel neural network for modeling full portfolio of chilled water stations in a single unified model."
+        "Joined as the company's first machine learning specialist and founded its ML program, taking it from a blank slate to four model families in production: station load forecasting, chiller sequencing, campus power forecasting, and data imputation.",
+        "Led all ML initiatives, setting technical direction for two engineers and authoring the program charter that defines the company's principles and standards for reproducibility, testing, code review, CI/CD, and model lifecycle management.",
+        "Built the ML platform on GCP and Kubernetes (Airflow orchestration, MLflow experiment tracking and model registry, CI/CD) and a shared framework and project template that hold every ML project to enforced typing, test coverage gates, and containerized deployment.",
+        "Designed a novel transformer trained jointly on a portfolio of chilled water plants and tens of thousands of sensor points, with a single set of weights that transfers to new buildings.",
+        "Validated the transformer on 280 million held-out readings: it reconstructs missing power data to within 3.8% error and temperatures to within 0.8%, with calibrated uncertainty.",
+        "Deployed the transformer as a live service that fills sensor outages in plant data with a prediction interval on every value.",
+        "Replaced a campus power forecast hard-coded into on-site hardware, which could not be updated, with a cloud-hosted ML system that detects model drift, retrains automatically, and promotes a new model only when it beats the incumbent."
       ]
     },
     {
