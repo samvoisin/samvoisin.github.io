@@ -46,10 +46,9 @@
       "startDate": "2023-10-01",
       "endDate": "2025-03-01",
       "highlights": [
-        "Implemented modern ML algorithms and DNN architectures for time series forecasting.",
-        "Designed ML system architectures based on contemporary design patterns.",
-        "Constructed ETL pipelines using Python, SQL, and PySpark on large-scale data clusters.",
-        "Established company-wide DevOps program."
+        "Established the company-wide DevOps program, defining its standards for coding, code review, testing, and deployment.",
+        "Designed ML system architectures and implemented deep neural networks for time series forecasting of consumer behavior.",
+        "Constructed ETL pipelines in Python, SQL, and PySpark for consumer behavior analysis, on data sets of up to one billion records."
       ]
     },
     {
