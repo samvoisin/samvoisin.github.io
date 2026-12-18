@@ -58,8 +58,10 @@
       "startDate": "2022-03-01",
       "endDate": "2023-10-01",
       "highlights": [
-        "Developed flexible document processing pipelines for information extraction and classification.",
-        "Designed and implemented large language model (LLM) infrastructure."
+        "Led the initiative to bring large language models (LLMs) into the data science stack, designing and building infrastructure that unified the company's approach to document extraction, classification, and summarization across industries and customers.",
+        "Integrated that LLM infrastructure into a production document pipeline processing up to 100,000 pages per day.",
+        "Implemented an asynchronous event loop that made document processing six times faster.",
+        "Worked across functional teams to rapidly translate customer needs into solutions."
       ]
     },
     {
